@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Francisco Torres Blanquel · Datos, BI y desarrollo web</title>
+<meta name="description" content="Portafolio de José Francisco Torres Blanquel, estudiante de Ingeniería en TI (UPVT). Datos, BI y desarrollo web. Toluca, México.">
+<style>
+:root{--bg:#081A33;--bg2:#0E2B4F;--card:#10305A;--line:#1E4A7A;--teal:#2DD4BF;--teal2:#5EEAD4;--txt:#E6EEF8;--mut:#A9BBD3}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:linear-gradient(160deg,var(--bg),var(--bg2) 60%,#123B63);color:var(--txt);line-height:1.55}
+a{color:var(--teal2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{padding:64px 0 40px}
+.kicker{color:var(--teal2);font-weight:700;letter-spacing:3px;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,50px);margin:10px 0 6px;line-height:1.1}
+.sub{font-size:20px;color:var(--mut);margin:0 0 18px}
+.avail{display:inline-block;background:rgba(45,212,191,.12);border:1px solid rgba(94,234,212,.6);color:var(--teal2);padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.btns{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{text-decoration:none;padding:10px 18px;border-radius:10px;font-weight:700;font-size:15px;border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.04)}
+.btn.primary{background:var(--teal);color:#062033;border-color:var(--teal)}
+section{padding:28px 0}
+h2{font-size:24px;margin:0 0 16px;display:flex;align-items:center;gap:10px}
+h2:before{content:"";width:6px;height:22px;background:var(--teal);border-radius:3px}
+.about{color:var(--mut);max-width:780px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:rgba(16,48,90,.75);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column}
+.card h3{margin:0 0 6px;font-size:18px}
+.tag{font-size:12px;color:var(--teal2);font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.card p{color:var(--mut);margin:8px 0 12px;font-size:15px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:999px;background:rgba(45,212,191,.10);border:1px solid rgba(94,234,212,.45);color:#D9F5F1}
+.links{margin-top:12px;font-size:14px;display:flex;gap:14px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:600}
+.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:center}
+.feature svg{width:100%;height:auto}
+@media(max-width:760px){.feature{grid-template-columns:1fr}}
+.tl{border-left:2px solid var(--line);padding-left:18px;margin-left:4px}
+.tl div{margin-bottom:16px}
+.tl b{font-size:16px}
+.tl span{color:var(--mut);font-size:14px;display:block}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.skills div{background:rgba(16,48,90,.6);border:1px solid var(--line);border-radius:12px;padding:14px}
+.skills h4{margin:0 0 8px;font-size:14px;color:var(--teal2)}
+footer{padding:30px 0 50px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Ingeniería en TI · UPVT · Toluca, Méx.</div>
+  <h1>José Francisco Torres Blanquel</h1>
+  <p class="sub">Datos, inteligencia de negocios (BI) y desarrollo web</p>
+  <span class="avail">Disponible para estadía profesional desde enero de 2027</span>
+  <div class="btns">
+    <a class="btn primary" href="https://www.linkedin.com/in/josefranciscotorresblanquel/">LinkedIn</a>
+    <a class="btn" href="https://github.com/wiberhase">GitHub</a>
+    <a class="btn" href="mailto:josefranciscotorresblanquel@gmail.com">Correo</a>
+  </div>
+</header>
+
+<section>
+  <h2>Sobre mí</h2>
+  <p class="about">Técnico en Informática y estudiante de Ingeniería en Tecnologías de la Información. He trabajado el proceso completo de datos: ETL con Talend, data warehouse en SQL Server y tableros en Power BI. También desarrollo aplicaciones web y móviles con Laravel, Ionic/Angular y React, y prototipos IoT con ESP32. Busco un equipo donde aportar en análisis de datos, digitalización o TI y seguir aprendiendo.</p>
+</section>
+
+<section>
+  <h2>Proyectos</h2>
+  <div class="grid">
+    <div class="card feature">
+      <div>
+        <div class="tag">Datos y BI · académico</div>
+        <h3>Data warehouse de incidencias de tráfico</h3>
+        <p>Proyecto en equipo de 3 personas. Diseñamos un modelo estrella en SQL Server con una tabla de hechos de incidencias y 7 dimensiones, construimos los procesos ETL con Talend Open Studio a partir de datos abiertos del Gobierno Vasco y creamos tableros en Power BI para identificar zonas, tipos y causas con más incidencias, como apoyo para decidir dónde ubicar una flota de grúas.</p>
+        <div class="chips"><span class="chip">SQL Server</span><span class="chip">Talend ETL</span><span class="chip">Power BI</span><span class="chip">Modelo estrella</span></div>
+      </div>
+      <svg viewBox="0 0 360 230" role="img" aria-label="Esquema simplificado del modelo estrella">
+        <g stroke="#7DD3FC" stroke-opacity=".5" stroke-width="2">
+          <line x1="180" y1="115" x2="60" y2="40"/><line x1="180" y1="115" x2="180" y2="22"/><line x1="180" y1="115" x2="300" y2="40"/>
+          <line x1="180" y1="115" x2="50" y2="125"/><line x1="180" y1="115" x2="310" y2="125"/><line x1="180" y1="115" x2="95" y2="205"/><line x1="180" y1="115" x2="265" y2="205"/>
+        </g>
+        <g font-family="Arial" font-size="11" fill="#D9F5F1" text-anchor="middle">
+          <g fill="#0E2B4F" stroke="#7DD3FC" stroke-width="1.5">
+            <rect x="22" y="26" width="76" height="28" rx="6"/><rect x="142" y="8" width="76" height="28" rx="6"/><rect x="262" y="26" width="76" height="28" rx="6"/>
+            <rect x="12" y="111" width="76" height="28" rx="6"/><rect x="272" y="111" width="76" height="28" rx="6"/><rect x="57" y="191" width="76" height="28" rx="6"/><rect x="227" y="191" width="76" height="28" rx="6"/>
+          </g>
+          <text x="60" y="44">Tipo</text><text x="180" y="26">Causa</text><text x="300" y="44">Provincia</text>
+          <text x="50" y="129">Nivel</text><text x="310" y="129">Fecha</text><text x="95" y="209">Carretera</text><text x="265" y="209">Sentido</text>
+        </g>
+        <rect x="128" y="95" width="104" height="40" rx="9" fill="#2DD4BF"/>
+        <text x="180" y="120" font-family="Arial" font-size="13" font-weight="700" fill="#062033" text-anchor="middle">Incidencias</text>
+      </svg>
+    </div>
+
+    <div class="card">
+      <div class="tag">IoT · web · móvil</div>
+      <h3>FruitSense</h3>
+      <p>Medidor de maduración de jitomate: un ESP32 con sensor de color envía lecturas a una API en PHP con MySQL. Una PWA y una app Android muestran las mediciones, permiten calibrar el sensor y clasifican cada jitomate por etapa de maduración.</p>
+      <div class="chips"><span class="chip">ESP32</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">PWA</span><span class="chip">Capacitor</span></div>
+      <div class="links"><a href="https://github.com/wiberhase/fruitsense-web">Código web</a><a href="https://github.com/wiberhase/fruitsense-app">App Android</a></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">Web · API REST</div>
+      <h3>Sistema de papelería</h3>
+      <p>Catálogo de productos por categoría, cotizaciones e inicio de sesión. API REST en Laravel con Sanctum y frontend en React con Material UI.</p>
+      <div class="chips"><span class="chip">Laravel</span><span class="chip">Sanctum</span><span class="chip">React</span><span class="chip">MUI</span></div>
+      <div class="links"><a href="https://github.com/wiberhase/backend-papeleria">Backend</a><a href="https://github.com/wiberhase/frontend-papeleria">Frontend</a></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">Móvil</div>
+      <h3>Sazón al Toque</h3>
+      <p>App móvil de comida con vistas para cliente y vendedor y un catálogo de platillos por categoría.</p>
+      <div class="chips"><span class="chip">Ionic</span><span class="chip">Angular</span><span class="chip">Capacitor</span></div>
+      <div class="links"><a href="https://github.com/wiberhase/sazon-al-toque">Código</a></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">Web · e-commerce</div>
+      <h3>Carrito de compras</h3>
+      <p>Tienda en línea con carrito, checkout y paneles separados para vendedor, operador y administrador.</p>
+      <div class="chips"><span class="chip">Laravel</span><span class="chip">Blade</span><span class="chip">Alpine.js</span></div>
+      <div class="links"><a href="https://github.com/wiberhase/Carrito-de-comparas-Laravel">Código</a></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">Web</div>
+      <h3>Biblioteca</h3>
+      <p>Sistema de préstamo de libros con autenticación, roles de usuario y panel con libros y préstamos.</p>
+      <div class="chips"><span class="chip">Laravel 12</span><span class="chip">Breeze</span><span class="chip">Tailwind CSS</span></div>
+      <div class="links"><a href="https://github.com/wiberhase/biblioteca">Código</a></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">ERP · académico</div>
+      <h3>Implementación de Odoo (caso GRUMA)</h3>
+      <p>Configuré Odoo 18 con inventario, compras, ventas, facturación y empleados; registré catálogos y completé el ciclo de compra, venta y facturación.</p>
+      <div class="chips"><span class="chip">Odoo 18</span><span class="chip">PostgreSQL</span><span class="chip">Excel</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Experiencia</h2>
+  <div class="tl">
+    <div><b>Estancia profesional II · UAEMéx</b><span>Enero – abril de 2026</span>Nueva versión del sistema web de préstamo de materiales para docentes con Laravel y MySQL, aplicando MVC.</div>
+    <div><b>Estancia profesional I · UAEMéx</b><span>Enero – abril de 2025</span>Primera versión del sistema con HTML, CSS, JavaScript, PHP y MySQL.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Habilidades</h2>
+  <div class="skills">
+    <div><h4>Datos y BI</h4>Power BI, Talend (ETL), modelo estrella, SQL Server, MySQL, PostgreSQL, Excel y Power Query</div>
+    <div><h4>Desarrollo</h4>Python, PHP, Laravel, JavaScript, TypeScript, React, Ionic/Angular, Java, C</div>
+    <div><h4>Móvil e IoT</h4>Capacitor, Android Studio, ESP32</div>
+    <div><h4>Infraestructura</h4>Linux, redes Cisco, GNS3, virtualización, Git y GitHub</div>
+  </div>
+</section>
+
+<section>
+  <h2>Certificaciones</h2>
+  <div class="links" style="font-size:16px;flex-direction:column;gap:8px">
+    <a href="https://www.credly.com/badges/b4459989-3584-4161-92d8-4454ed2c3100">AWS Academy Graduate – Cloud Foundations</a>
+    <a href="https://www.credly.com/badges/93f406a9-aee1-4dda-a78b-f2d3b6e72a85">AWS Academy Graduate – Cloud Security Foundations</a>
+  </div>
+</section>
+
+<footer>José Francisco Torres Blanquel · josefranciscotorresblanquel@gmail.com · Toluca, Estado de México</footer>
+</div>
+</body>
+</html>
