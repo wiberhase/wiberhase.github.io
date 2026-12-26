@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>José Francisco Torres Blanquel · Datos, automatización e IA</title>
-<meta name="description" content="Estudiante de Ingeniería en TI (UPVT) en Toluca. Tableros en Power BI, sistemas web y automatización con IA. Busco estadía desde enero de 2027.">
+<meta name="description" content="Estudiante de Ingeniería en TI (UPVT) en Toluca. Sistemas web, tableros en Power BI, redes seguras y automatización con IA. Busco estadía desde enero de 2027.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="José Francisco Torres Blanquel · Datos, automatización e IA">
 <meta property="og:description" content="Convierto procesos manuales en tableros, sistemas web y automatizaciones. Toluca, México.">
@@ -82,7 +82,7 @@ dd{margin:0;color:var(--mut)}
 <div>
 <span class="st">Disponible para estadía desde enero de 2027</span>
 <h1>Convierto procesos manuales en tableros, sistemas y automatizaciones</h1>
-<p class="lead">Soy estudiante de Ingeniería en Tecnologías de la Información en la UPVT, en Toluca. Trabajo con Power BI, SQL, Python y Laravel, y uso inteligencia artificial para agilizar procesos.</p>
+<p class="lead">Soy estudiante de Ingeniería en Tecnologías de la Información en la UPVT, en Toluca. Desarrollo sistemas web con Laravel y React, hago tableros en Power BI y armo redes seguras. También uso inteligencia artificial para agilizar procesos.</p>
 <div class="b"><a class="btn p" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josefranciscotorresblanquel@gmail.com&amp;su=Contacto%20desde%20tu%20portafolio">Escribirme</a><button class="btn cp" type="button">Copiar correo</button><a class="btn" href="https://www.linkedin.com/in/josefranciscotorresblanquel/">LinkedIn</a><a class="btn" href="https://github.com/wiberhase">GitHub</a></div>
 <p class="mail">josefranciscotorresblanquel@gmail.com</p>
 </div>
@@ -111,6 +111,16 @@ dd{margin:0;color:var(--mut)}
 
 <article class="big">
 <div>
+<h3>Una red que detecta y bloquea ataques</h3>
+<p>Laboratorio en GNS3 para publicar una aplicación web de forma segura. Simulé una inyección SQL desde fuera y el sistema bloqueó al equipo atacante.</p>
+<ul><li>Firewall pfSense con reglas por zona y Suricata para detectar intrusos</li><li>Balanceador HAProxy que reparte las visitas entre dos servidores web</li><li>Dos bases de datos sincronizadas: si falla la principal, entra la otra</li></ul>
+<p class="t">GNS3, pfSense, Suricata, HAProxy, Docker, MariaDB, Cisco</p>
+</div>
+<svg viewBox="0 0 380 250" role="img" aria-label="Red en tres zonas: internet, servidores web y red interna, separadas por un firewall"><g fill="none" stroke="#0B7A70" stroke-width="2"><path d="M92 125h40M214 104l38-38M214 146l38 38"/><path d="M126 120l6 5-6 5M243 67l9-1-1 9M251 175l1 9-9-1"/></g><rect x="4" y="96" width="88" height="58" rx="9" fill="#FDE9E3" stroke="#E9B7A6"/><rect x="132" y="92" width="84" height="66" rx="9" fill="#0B2140"/><rect x="252" y="14" width="124" height="84" rx="9" fill="#F5F7FA" stroke="#C5D1DF"/><rect x="252" y="152" width="124" height="84" rx="9" fill="#2DD4BF"/><g font-family="Segoe UI,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#0B2140"><g font-weight="600"><text x="48" y="130">Internet</text><text x="174" y="122" fill="#fff">Firewall</text><text x="314" y="42">Servidores web</text><text x="314" y="180">Red interna</text></g><g font-size="12.5"><text x="174" y="141" fill="#C9D7EA">Suricata</text><text x="314" y="62">Balanceador</text><text x="314" y="80">Web 1 y Web 2</text><text x="314" y="200">DNS y usuarios</text><text x="314" y="218">Base 1 y Base 2</text></g></g></svg>
+</article>
+
+<article class="big">
+<div>
 <h3>¿Dónde ubicar una flota de grúas?</h3>
 <p>Proyecto en equipo de 3 personas. Con datos abiertos de tráfico del Gobierno Vasco identificamos las zonas y causas con más incidencias.</p>
 <ul><li>Data warehouse en SQL Server con modelo estrella y 7 dimensiones</li><li>Procesos ETL con Talend Open Studio</li><li>Tableros en Power BI para apoyar la decisión</li></ul>
@@ -120,11 +130,14 @@ dd{margin:0;color:var(--mut)}
 </article>
 
 <div class="g">
+<article class="c"><h3>¿Qué alumnos podrían desertar?</h3><p>Clasifiqué datos públicos con árboles de decisión. C4.5 acertó en 87.9 % de los casos de deserción escolar, y lo presenté en un tablero.</p><p class="t">Altair AI Studio, ID3, C4.5, Power BI</p></article>
 <article class="c"><h3>FruitSense</h3><p>Medidor de maduración de jitomate. Un ESP32 con sensor de color envía las lecturas por Wi-Fi, y una app las muestra y clasifica por etapa.</p><p class="t">ESP32, PHP, MySQL, PWA, Capacitor</p><div class="lk"><a href="https://github.com/wiberhase/fruitsense-web">Código web</a><a href="https://github.com/wiberhase/fruitsense-app">App Android</a></div></article>
 <article class="c"><h3>Agenda personal</h3><p>App de calendario, tareas y presupuesto con recordatorios, conectada a una API propia.</p><p class="t">React, Capacitor, Laravel, API REST</p></article>
-<article class="c"><h3>Sistema de papelería</h3><p>Catálogo, armado de kits y cotizaciones. La API y la tienda web están separadas y se comunican con inicio de sesión por tokens.</p><p class="t">Laravel Sanctum, MySQL, React</p><div class="lk"><a href="https://github.com/wiberhase/backend-papeleria">API</a><a href="https://github.com/wiberhase/frontend-papeleria">Tienda web</a></div></article>
+<article class="c"><h3>Sistema de papelería</h3><p>El cliente arma su cotización en línea y recibe un folio. En el mostrador se busca el folio, se cobra y la venta entra al corte de caja.</p><p class="t">React, TypeScript, Laravel, MySQL</p><div class="lk"><a href="https://github.com/wiberhase/backend-papeleria">API</a><a href="https://github.com/wiberhase/frontend-papeleria">Tienda web</a></div></article>
+<article class="c"><h3>Chat en red</h3><p>Chat grupal y privado entre varias computadoras. El servidor atiende a cada usuario en su propio hilo y guarda los mensajes cifrados.</p><p class="t">Java, Swing, sockets, MySQL</p></article>
 <article class="c"><h3>ERP con Odoo</h3><p>Caso práctico de GRUMA. Configuré inventario, compras, ventas y facturación, y completé el ciclo de compra a venta.</p><p class="t">Odoo 18, PostgreSQL, Excel</p></article>
 <article class="c"><h3>Tienda en línea</h3><p>Carrito, proceso de compra y paneles separados para vendedor, operador y administrador.</p><p class="t">Laravel, MySQL, Alpine.js</p><div class="lk"><a href="https://github.com/wiberhase/Carrito-de-comparas-Laravel">Código</a></div></article>
+<article class="c"><h3>Simulador de trenes</h3><p>Proyecto en equipo para practicar concurrencia. Cada tren es un hilo, y en cada cruce solo pasa uno a la vez.</p><p class="t">Java, hilos, Swing</p></article>
 <article class="c"><h3>Sazón al Toque</h3><p>App móvil de pedidos de comida, con vistas para cliente y vendedor.</p><p class="t">Ionic, Angular, Capacitor</p><div class="lk"><a href="https://github.com/wiberhase/sazon-al-toque">Código</a></div></article>
 </div>
 </section>
@@ -136,7 +149,7 @@ dd{margin:0;color:var(--mut)}
 <div class="e"><b>Ingeniería en Tecnologías de la Información</b><span>UPVT, promedio de 8.5</span>Materias concluidas. Solo me falta la estadía.</div>
 </div>
 <div><h2>Herramientas</h2>
-<dl><dt>Datos</dt><dd>Power BI, SQL Server, MySQL, Talend, Excel, Power Query</dd><dt>Desarrollo</dt><dd>Python, PHP, Laravel, JavaScript, React, API REST</dd><dt>IA</dt><dd>API de Gemini, ChatGPT y Copilot para programar y agilizar procesos</dd><dt>Infraestructura</dt><dd>Linux, redes Cisco, virtualización, Git</dd></dl>
+<dl><dt>Datos</dt><dd>Power BI, SQL Server, MySQL, Talend, Altair AI Studio, Excel, Power Query</dd><dt>Desarrollo</dt><dd>PHP, Laravel, JavaScript, React, Java, Python, API REST</dd><dt>IA</dt><dd>API de Gemini, Claude, ChatGPT y Copilot para programar y agilizar procesos</dd><dt>Redes y sistemas</dt><dd>Redes Cisco, pfSense, HAProxy, Docker, Linux, Windows, virtualización, Git</dd></dl>
 <h2 style="margin-top:42px">Certificaciones</h2>
 <ul><li><a href="https://www.coursera.org/account/accomplishments/verify/T4USTNK89FDG">Google: Datos, datos, en todas partes</a></li><li><a href="https://www.credly.com/badges/b4459989-3584-4161-92d8-4454ed2c3100">AWS Academy: Cloud Foundations</a></li><li><a href="https://www.credly.com/badges/93f406a9-aee1-4dda-a78b-f2d3b6e72a85">AWS Academy: Cloud Security Foundations</a></li><li>Cisco: Introduction to Packet Tracer</li></ul>
 </div>
@@ -145,7 +158,7 @@ dd{margin:0;color:var(--mut)}
 
 <div class="end" id="contacto"><div class="w">
 <h2>¿Buscas becario en Toluca, Lerma o Metepec?</h2>
-<p>Busco mi estadía en análisis de datos, automatización o TI a partir de enero de 2027, con interés en continuar en la empresa.</p>
+<p>Busco mi estadía en desarrollo, datos, redes o soporte de TI a partir de enero de 2027, con interés en continuar en la empresa.</p>
 <div class="b"><a class="btn p" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josefranciscotorresblanquel@gmail.com&amp;su=Contacto%20desde%20tu%20portafolio">Escribirme</a><button class="btn cp" type="button">Copiar correo</button><a class="btn" href="https://www.linkedin.com/in/josefranciscotorresblanquel/">LinkedIn</a></div>
 <p class="mail">josefranciscotorresblanquel@gmail.com</p>
 <small>José Francisco Torres Blanquel, Toluca, Estado de México</small>
