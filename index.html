@@ -56,11 +56,12 @@ h1{font-size:clamp(39px,5.6vw,62px);line-height:1.05;letter-spacing:-.025em;marg
 .al{background:#FDE9E3;color:#A5371A;font-weight:600;padding:3px 10px;border-radius:99px;font-size:13px}
 @media (prefers-reduced-motion:no-preference){.chat .m,.tk{opacity:0;animation:in .5s forwards}.m:nth-child(1){animation-delay:.3s}.m:nth-child(2){animation-delay:1.1s}.tk{animation-delay:1.9s}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
 .cp{font:inherit;font-weight:600;color:var(--teal);background:none;border:0;padding:4px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.big:has(.sh){grid-template-columns:1fr;gap:24px}
 .sh{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
 .sh img{display:block;width:100%;height:auto}
 .sh:hover{border-color:var(--deep)}
 .c .sh{margin:-23px -23px 18px;border:0;border-bottom:1px solid var(--line);border-radius:13px 13px 0 0}
-.c .sh img{aspect-ratio:16/9;object-fit:cover;object-position:top}
+.c .sh img{aspect-ratio:16/9;object-fit:cover;object-position:left top}
 .mas{margin:34px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .mas li{display:grid;grid-template-columns:210px 1fr auto;gap:4px 24px;align-items:baseline;margin:0;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
 .mas b{color:var(--ink)}
@@ -132,7 +133,7 @@ dd{margin:0;color:var(--mut)}
 <ul><li>La IA decide cuándo crear un ticket o consultar uno existente</li><li>Cada ticket nuevo avisa al equipo por Telegram</li><li>Panel con tickets, prioridades y métricas desde MySQL</li></ul>
 <p class="t">PHP, MySQL, API de Gemini, API de Telegram, JavaScript</p>
 </div>
-<a class="sh" href="soporte.avif"><img src="soporte.avif" width="640" height="360" alt="Mesa de ayuda: conversación con el asistente y lista de tickets, con datos de ejemplo" loading="lazy"></a>
+<a class="sh" href="soporte.avif?v=2"><img src="soporte.avif?v=2" width="960" height="420" alt="Mesa de ayuda: conversación con el asistente y lista de tickets, con datos de ejemplo" loading="lazy"></a>
 </article>
 
 <article class="big">
@@ -143,7 +144,7 @@ dd{margin:0;color:var(--mut)}
 <p class="t">React, TypeScript, Laravel, MySQL</p>
 <div class="lk"><a href="https://github.com/wiberhase/backend-papeleria">Código de la API</a><a href="https://github.com/wiberhase/frontend-papeleria">Código de la tienda</a></div>
 </div>
-<a class="sh" href="papeleria.avif"><img src="papeleria.avif" width="640" height="360" alt="Punto de venta de la papelería con productos, folio de cotización y total a cobrar" loading="lazy"></a>
+<a class="sh" href="papeleria.avif?v=2"><img src="papeleria.avif?v=2" width="960" height="493" alt="Punto de venta de la papelería con productos, folio de cotización y total a cobrar" loading="lazy"></a>
 </article>
 
 <article class="big">
@@ -167,10 +168,10 @@ dd{margin:0;color:var(--mut)}
 </article>
 
 <div class="g">
-<article class="c"><a class="sh" href="tablero.avif"><img src="tablero.avif" width="560" height="315" alt="Tablero de Power BI con indicadores y gráficas de deserción escolar" loading="lazy"></a><h3>¿Qué alumnos podrían desertar?</h3><p>Clasifiqué datos públicos con árboles de decisión. C4.5 acertó en 87.9 % de los casos, y lo presenté en un tablero.</p><p class="t">Power BI, Altair AI Studio, ID3, C4.5</p></article>
-<article class="c"><a class="sh" href="tienda.avif"><img src="tienda.avif" width="560" height="315" alt="Tienda en línea con productos de ejemplo y sus precios" loading="lazy"></a><h3>Tienda en línea</h3><p>Carrito, proceso de compra y paneles separados para vendedor, operador y administrador.</p><p class="t">Laravel, MySQL, Alpine.js</p><div class="lk"><a href="https://github.com/wiberhase/Carrito-de-comparas-Laravel">Código</a></div></article>
-<article class="c"><a class="sh" href="agenda.avif"><img src="agenda.avif" width="560" height="315" alt="Calendario mensual de la agenda con eventos de ejemplo" loading="lazy"></a><h3>Agenda personal</h3><p>App de calendario, tareas y presupuesto con recordatorios, conectada a una API propia.</p><p class="t">React, Capacitor, Laravel, API REST</p></article>
-<article class="c"><a class="sh" href="biblioteca.avif"><img src="biblioteca.avif" width="560" height="315" alt="Catálogo de la biblioteca con libros y ejemplares disponibles" loading="lazy"></a><h3>Biblioteca</h3><p>Proyecto en equipo. Catálogo en línea con préstamos de libros y panel de administración.</p><p class="t">Laravel, Tailwind CSS, Alpine.js</p></article>
+<article class="c"><a class="sh" href="tablero.avif?v=2"><img src="tablero.avif?v=2" width="640" height="360" alt="Tablero de Power BI con indicadores y gráficas de deserción escolar" loading="lazy"></a><h3>¿Qué alumnos podrían desertar?</h3><p>Clasifiqué datos públicos con árboles de decisión. C4.5 acertó en 87.9 % de los casos, y lo presenté en un tablero.</p><p class="t">Power BI, Altair AI Studio, ID3, C4.5</p></article>
+<article class="c"><a class="sh" href="tienda.avif?v=2"><img src="tienda.avif?v=2" width="600" height="337" alt="Tienda en línea con productos de ejemplo y sus precios" loading="lazy"></a><h3>Tienda en línea</h3><p>Carrito, proceso de compra y paneles separados para vendedor, operador y administrador.</p><p class="t">Laravel, MySQL, Alpine.js</p><div class="lk"><a href="https://github.com/wiberhase/Carrito-de-comparas-Laravel">Código</a></div></article>
+<article class="c"><a class="sh" href="agenda.avif?v=2"><img src="agenda.avif?v=2" width="640" height="237" alt="Calendario mensual de la agenda con eventos de ejemplo" loading="lazy"></a><h3>Agenda personal</h3><p>App de calendario, tareas y presupuesto con recordatorios, conectada a una API propia.</p><p class="t">React, Capacitor, Laravel, API REST</p></article>
+<article class="c"><a class="sh" href="biblioteca.avif?v=2"><img src="biblioteca.avif?v=2" width="640" height="255" alt="Catálogo de la biblioteca con libros y ejemplares disponibles" loading="lazy"></a><h3>Biblioteca</h3><p>Proyecto en equipo. Catálogo en línea con préstamos de libros y panel de administración.</p><p class="t">Laravel, Tailwind CSS, Alpine.js</p></article>
 </div>
 
 <ul class="mas">
